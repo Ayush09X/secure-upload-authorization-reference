@@ -89,7 +89,7 @@ GitHub Actions runs the complete Pytest suite on pushes and pull requests.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/secure-upload-authorization-reference.git
+git clone https://github.com/Ayush09X/secure-upload-authorization-reference.git
 cd secure-upload-authorization-reference
 python3.12 -m venv .venv
 source .venv/bin/activate
